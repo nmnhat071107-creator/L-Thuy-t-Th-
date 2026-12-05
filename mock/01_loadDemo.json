@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "action": "loadDemo",
+  "result": {
+    "intersectionsCreated": 4,
+    "pxPerKm": 60
+  },
+  "state": {
+    "nodes": [
+      { "id": 0, "label": "A", "x": 140, "y": 110, "isIntersection": false, "isStation": false, "accidentVictims": 0, "degree": 3 },
+      { "id": 1, "label": "B", "x": 440, "y": 90, "isIntersection": false, "isStation": false, "accidentVictims": 0, "degree": 3 },
+      { "id": 2, "label": "C", "x": 740, "y": 130, "isIntersection": false, "isStation": false, "accidentVictims": 0, "degree": 4 },
+      { "id": 3, "label": "D", "x": 110, "y": 310, "isIntersection": false, "isStation": false, "accidentVictims": 0, "degree": 3 },
+      { "id": 4, "label": "E", "x": 420, "y": 330, "isIntersection": false, "isStation": false, "accidentVictims": 0, "degree": 4 },
+      { "id": 5, "label": "F", "x": 760, "y": 310, "isIntersection": false, "isStation": false, "accidentVictims": 0, "degree": 4 },
+      { "id": 6, "label": "G", "x": 150, "y": 510, "isIntersection": false, "isStation": false, "accidentVictims": 0, "degree": 3 },
+      { "id": 7, "label": "H", "x": 440, "y": 530, "isIntersection": false, "isStation": false, "accidentVictims": 0, "degree": 4 },
+      { "id": 8, "label": "J", "x": 740, "y": 490, "isIntersection": false, "isStation": false, "accidentVictims": 0, "degree": 3 }
+    ],
+    "roadTypes": [
+      { "code": 0, "name": "local", "labelVi": "Đường nhánh", "defaultKmh": 30 },
+      { "code": 1, "name": "main", "labelVi": "Đường chính", "defaultKmh": 50 },
+      { "code": 2, "name": "highway", "labelVi": "Cao tốc", "defaultKmh": 80 }
+    ],
+    "limits": {
+      "pxPerKm": 60,
+      "mergeRadiusPx": 12,
+      "tJunctionRadiusPx": 10
+    }
+  }
+}
