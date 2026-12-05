@@ -1,0 +1,1 @@
+{"ok":true,"action":"shortestPath","result":{"reachable":true,"timeH":0.0445431003804,"minutes":2.67258602282,"lengthKm":3.00665927567,"path":[{"nodeId":1,"label":"B","x":400,"y":80},{"nodeId":0,"label":"A","x":100,"y":100}],"legs":[{"edgeId":0,"from":1,"to":0,"type":1,"speedKmh":67.5,"lengthKm":3.00665927567,"timeH":0.0445431003804,"cumulativeH":0.0445431003804}]}}

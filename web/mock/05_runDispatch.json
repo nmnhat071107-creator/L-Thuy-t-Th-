@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "action": "runDispatch",
+  "result": {
+    "strategy": "greedy",
+    "returnStrategy": "home",
+    "shortage": true,
+    "totalVictims": 5,
+    "totalDispatchedWave1": 4,
+    "waitingForWave2": 1,
+    "warnings": [
+      "Chờ xe đợt sau: điểm A còn 1 nạn nhân đang chờ"
+    ],
+    "routes": [
+      { "vehicleId": "AMB-01", "wave": 1, "stationCode": "S1", "accidentLabel": "A", "minutes": 2.45 },
+      { "vehicleId": "AMB-02", "wave": 1, "stationCode": "S1", "accidentLabel": "A", "minutes": 2.45 },
+      { "vehicleId": "AMB-03", "wave": 1, "stationCode": "S2", "accidentLabel": "A", "minutes": 4.92 },
+      { "vehicleId": "AMB-04", "wave": 1, "stationCode": "S2", "accidentLabel": "A", "minutes": 4.92 }
+    ]
+  }
+}
